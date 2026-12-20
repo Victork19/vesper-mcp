@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vesper-mcp"
+version = "0.1.0"
+description = "Vesper: decision safety layer for autonomous agents. MCP server with failure memory, policy guardrails and signed decision receipts."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+authors = [{ name = "Victor Uko", email = "bigvik.dev@gmail.com" }]
+requires-python = ">=3.9"
+keywords = ["mcp", "agents", "guardrails", "ai-safety", "vesper"]
+classifiers = [
+    "License :: OSI Approved :: Apache Software License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development :: Libraries",
+]
+
+[project.scripts]
+vesper-mcp = "vesper_mcp.server:main"
+
+[project.urls]
+Homepage = "https://github.com/Victork19/vesper-mcp"
+Repository = "https://github.com/Victork19/vesper-mcp"
+
+[tool.setuptools]
+packages = ["vesper_mcp"]
