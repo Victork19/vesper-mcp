@@ -169,8 +169,12 @@ def serve_http(port: int) -> None:
     HTTPServer(("0.0.0.0", port), Handler).serve_forever()
 
 
-if __name__ == "__main__":
+def main():
     if "--http" in sys.argv:
         serve_http(int(sys.argv[sys.argv.index("--http") + 1]))
     else:
         serve_stdio()
+
+
+if __name__ == "__main__":
+    main()
